@@ -1,0 +1,5 @@
+model,batch_size,ground_truth_ms,graph_source,graph_key,static_row
+repvgg_b3g4,8,26.91696636835734,derived_repvgg_batch_and_macs,repvgg_b3g4_8,
+repvgg_b3g4,32,65.06704895019531,derived_repvgg_batch_and_macs,repvgg_b3g4_32,
+repvgg_b3g4,64,124.2425377146403,archived_repvgg,repvgg_b3g4_64,
+repvgg_b3g4,128,243.1935110982259,archived_repvgg,repvgg_b3g4_128,

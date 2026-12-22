@@ -50,9 +50,9 @@ def balanced_report(out, rows):
         score = metrics(group)
         table.append(dict(model="RepVGG-B3g4" if label=="repvgg_b3g4" else label, mae_ms=score["mae_ms"], mape_pct=score["mape_pct"]))
     write(out / "balanced_table.csv", table)
-    print_table(["Model", "MAE (ms)", "MAPE (%)"],
-                [[r["model"], f"{r['mae_ms']:.2f}", f"{r['mape_pct']:.2f}"]
-                 for r in table], right=(1, 2))
+    print_table(["Model", "MAPE (%)"],
+                [[r["model"], f"{r['mape_pct']:.2f}"]
+                 for r in table], right=(1,))
 
 @torch.no_grad()
 def predict(model, batches, items, scale, device):
